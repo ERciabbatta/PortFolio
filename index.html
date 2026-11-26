@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Massimo Minni</title>
+<meta name="description" content="Portfolio di Massimo Minni, sviluppatore di Roma: Flutter, C++ e Java.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--BODY-START-->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#top">~/massimo<span>.minni</span></a>
+    <nav class="nav" aria-label="Principale">
+      <ul class="nav-links">
+        <li><a href="#chi-sono" data-i18n="nav.about">Chi sono</a></li>
+        <li><a href="#progetti" data-i18n="nav.projects">Progetti</a></li>
+        <li><a href="#competenze" data-i18n="nav.skills">Competenze</a></li>
+        <li><a href="#contatti" data-i18n="nav.contact">Contatti</a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="Lingua / Language">
+        <button type="button" id="lang-it" data-lang="it" aria-pressed="true">IT</button>
+        <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="label" data-i18n="hero.label">// ciao, sono</p>
+      <h1>Massimo Minni</h1>
+      <p class="role">
+        <span class="sr-only" data-i18n="hero.role.sr">Sviluppo app con Flutter, software in C / C++, programmi in Java e backend con Firebase</span>
+        <span aria-hidden="true"><span data-i18n="hero.role.prefix">Sviluppo</span> <span class="typed" id="typed">app con Flutter</span><span class="caret"></span></span>
+      </p>
+      <p class="intro" data-i18n="hero.intro">Ho 18 anni, vivo a Roma e studio Informatica alla Sapienza. Sviluppo app mobile con Flutter e software con C++ e Java, quasi tutto imparato da autodidatta.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="#progetti" data-i18n="hero.cta1">Guarda i progetti</a>
+        <a class="btn btn-ghost" href="https://github.com/ERciabbatta" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.290 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.530-.49-2.69-.94-.09-.23-.48-.94-.82-1.130-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="chi-sono">
+    <div class="wrap">
+      <p class="label" data-i18n="about.label">// chi_sono</p>
+      <h2 data-i18n="about.title">L'informatica mi affascina da sempre</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p data-i18n="about.p1">La programmazione mi ha sempre incuriosito, e quasi tutto quello che so l'ho imparato da solo, un progetto alla volta. Mi sono diplomato in Informatica all'ITIS John von Neumann di Roma e oggi studio Informatica all'Università La Sapienza.</p>
+          <p data-i18n="about.p2">Nel frattempo lavoro come cameriere in location come la Casina Valadier e il Circolo degli Esteri. È un ambiente dove contano precisione, tempismo e calma, e sono le stesse qualità che porto nel codice.</p>
+          <p data-i18n="about.p3">Fuori dallo studio e dal lavoro pratico boxe e mi piace guidare. Sto cercando un lavoro come sviluppatore, in sede a Roma o da remoto.</p>
+        </div>
+        <ul class="facts">
+          <li><span class="fact-k" data-i18n="facts.age.k">Età</span><span class="fact-v" data-i18n="facts.age.v">18 anni</span></li>
+          <li><span class="fact-k" data-i18n="facts.city.k">Base</span><span class="fact-v" data-i18n="facts.city.v">Roma · in sede o da remoto</span></li>
+          <li><span class="fact-k" data-i18n="facts.study.k">Studi</span><span class="fact-v" data-i18n="facts.study.v">Informatica, Sapienza Università di Roma</span></li>
+          <li><span class="fact-k" data-i18n="facts.lang.k">Lingue</span><span class="fact-v"><span data-i18n="facts.lang.v">Italiano (madrelingua) · Inglese B1 (Cambridge)</span> <a class="doc-link" href="StatementOfResult.pdf" target="_blank" rel="noopener" data-i18n="cert.link">Vedi i risultati ↗</a></span></li>
+          <li><span class="fact-k" data-i18n="facts.status.k">Disponibilità</span><span class="fact-v" data-i18n="facts.status.v">Cerco lavoro come sviluppatore</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="progetti">
+    <div class="wrap">
+      <p class="label" data-i18n="projects.label">// progetti</p>
+      <h2 data-i18n="projects.title">Progetti selezionati</h2>
+      <div class="projects">
+        <a class="project" href="https://github.com/ERciabbatta/R8ed" target="_blank" rel="noopener">
+          <span class="project-path">ERciabbatta/R8ed</span>
+          <h3>R8ed</h3>
+          <p data-i18n="projects.r8ed">Piattaforma per la ricerca di personale a chiamata: i datori di lavoro trovano lavoratori giornalieri e chi cerca lavoro trova incarichi occasionali.</p>
+          <div class="project-foot">
+            <ul class="tags"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
+            <span class="arrow" data-i18n="projects.view">Vedi codice →</span>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/ERciabbatta/TwentyOne" target="_blank" rel="noopener">
+          <span class="project-path">ERciabbatta/TwentyOne · Android · iOS</span>
+          <h3>TwentyOne</h3>
+          <p data-i18n="projects.twentyone">App mobile per Android e iOS che aiuta a costruire nuove abitudini con un percorso guidato di 21 giorni, ispirato all'idea che tre settimane di costanza bastino a fissare un'abitudine.</p>
+          <div class="project-foot">
+            <ul class="tags"><li>Flutter</li><li>Dart</li><li>Firebase</li></ul>
+            <span class="arrow" data-i18n="projects.view">Vedi codice →</span>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/ERciabbatta/Notepad_copia" target="_blank" rel="noopener">
+          <span class="project-path">ERciabbatta/Notepad_copia</span>
+          <h3>Notepad</h3>
+          <p data-i18n="projects.notepad">Una replica in Java del classico Blocco note di Windows: editor di testo con apertura, modifica e salvataggio dei file.</p>
+          <div class="project-foot">
+            <ul class="tags"><li>Java</li></ul>
+            <span class="arrow" data-i18n="projects.view">Vedi codice →</span>
+          </div>
+        </a>
+        <a class="project" href="https://github.com/ERciabbatta/XboxCompatibility" target="_blank" rel="noopener">
+          <span class="project-path">ERciabbatta/XboxCompatibility</span>
+          <h3>Xbox Compatibility</h3>
+          <p data-i18n="projects.xbox">Un livello di traduzione che permette di avviare i giochi Xbox su PC. È il progetto più ambizioso a cui sto lavorando.</p>
+          <div class="project-foot">
+            <ul class="tags"><li>C++</li><li>C</li><li class="wip" data-i18n="tag.wip">In sviluppo</li></ul>
+            <span class="arrow" data-i18n="projects.view">Vedi codice →</span>
+          </div>
+        </a>
+      </div>
+      <p class="more"><span data-i18n="projects.more">Altri progetti e aggiornamenti su</span> <a href="https://github.com/ERciabbatta" target="_blank" rel="noopener">github.com/ERciabbatta</a></p>
+    </div>
+  </section>
+
+  <section id="competenze">
+    <div class="wrap">
+      <p class="label" data-i18n="skills.label">// competenze</p>
+      <h2 data-i18n="skills.title">Competenze ed esperienze</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3 data-i18n="skills.tech">Tecnologie</h3>
+          <ul class="skill-list">
+            <li class="skill-row"><span class="skill-name">Flutter / Dart</span><span class="skill-level" data-i18n="lvl.mid">intermedio</span><span class="meter"><span style="width:65%"></span></span></li>
+            <li class="skill-row"><span class="skill-name">Firebase</span><span class="skill-level" data-i18n="lvl.mid">intermedio</span><span class="meter"><span style="width:55%"></span></span></li>
+            <li class="skill-row"><span class="skill-name">C / C++</span><span class="skill-level" data-i18n="lvl.mid">intermedio</span><span class="meter"><span style="width:60%"></span></span></li>
+            <li class="skill-row"><span class="skill-name">Java</span><span class="skill-level" data-i18n="lvl.mid">intermedio</span><span class="meter"><span style="width:55%"></span></span></li>
+            <li class="skill-row"><span class="skill-name">HTML</span><span class="skill-level" data-i18n="lvl.base">base</span><span class="meter"><span style="width:35%"></span></span></li>
+            <li class="skill-row"><span class="skill-name">CSS</span><span class="skill-level" data-i18n="lvl.base">base</span><span class="meter"><span style="width:30%"></span></span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="skills.soft">Dalle esperienze di lavoro</h3>
+          <ul class="soft">
+            <li data-i18n="soft.1">Cura del dettaglio</li>
+            <li data-i18n="soft.2">Lavoro sotto pressione</li>
+            <li data-i18n="soft.3">Affidabilità</li>
+            <li data-i18n="soft.4">Lavoro in squadra</li>
+            <li data-i18n="soft.5">Rispetto delle procedure</li>
+            <li data-i18n="soft.6">Apprendimento autonomo</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="tl-heading" data-i18n="tl.edu">Formazione</h3>
+      <ol class="timeline">
+        <li>
+          <span class="tl-kind" data-i18n="tl.uni.k">In corso</span>
+          <div>
+            <h3 data-i18n="tl.uni.t">Informatica · Sapienza Università di Roma</h3>
+            <p data-i18n="tl.uni.d">Corso di laurea in Informatica.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-kind" data-i18n="tl.itis.k">Diploma</span>
+          <div>
+            <h3 data-i18n="tl.itis.t">Diploma in Informatica · ITIS John von Neumann, Roma</h3>
+            <p data-i18n="tl.itis.d">Istituto tecnico a indirizzo informatico, sede di via del Tufo.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-kind" data-i18n="tl.eng.k">Maggio 2024</span>
+          <div>
+            <h3 data-i18n="tl.eng.t">Inglese B1 · Cambridge English Preliminary (PET)</h3>
+            <p><span data-i18n="tl.eng.d">Superato con 149 punti sulla Cambridge English Scale.</span> <a class="doc-link" href="cambridge-b1-preliminary.pdf" target="_blank" rel="noopener" data-i18n="cert.link">Vedi i risultati ↗</a></p>
+          </div>
+        </li>
+      </ol>
+
+      <h3 class="tl-heading" data-i18n="tl.work">Esperienze di lavoro</h3>
+      <ol class="timeline">
+        <li>
+          <span class="tl-kind" data-i18n="tl.hosp.k">Circa 3 mesi · in corso</span>
+          <div>
+            <h3 data-i18n="tl.hosp.t">Cameriere · Casina Valadier, Circolo degli Esteri</h3>
+            <p data-i18n="tl.hosp.d">Servizio in sala in location di lusso a Roma, per eventi e clientela di alto livello, dove precisione e tempismo fanno la differenza.</p>
+          </div>
+        </li>
+        <li>
+          <span class="tl-kind" data-i18n="tl.sec.k">1 mese</span>
+          <div>
+            <h3 data-i18n="tl.sec.t">Addetto alla sicurezza · Fiera di Roma</h3>
+            <p data-i18n="tl.sec.d">Controllo degli accessi e vigilanza durante i concorsi pubblici, con il rispetto rigoroso di regole e procedure.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contatti" class="contact">
+    <div class="wrap">
+      <p class="label" data-i18n="contact.label">// contatti</p>
+      <h2 data-i18n="contact.title">Lavoriamo insieme</h2>
+      <p class="intro" data-i18n="contact.intro">Hai un progetto, un'offerta di lavoro o vuoi solo fare due chiacchiere sul codice? Scrivimi, rispondo volentieri.</p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-k">Email</span>
+          <span class="contact-v" id="email">smassimosminni@gmail.com</span>
+          <button type="button" class="copy" id="copy-email" data-i18n="contact.copy">Copia</button>
+        </li>
+        <li>
+          <span class="contact-k">GitHub</span>
+          <span class="contact-v"><a href="https://github.com/ERciabbatta" target="_blank" rel="noopener">github.com/ERciabbatta ↗</a></span>
+        </li>
+        <li>
+          <span class="contact-k" data-i18n="contact.where.k">Dove</span>
+          <span class="contact-v" data-i18n="contact.where.v">Roma · in sede o da remoto</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Massimo Minni</span>
+    <span data-i18n="footer">Scritto a mano in HTML, CSS e JavaScript</span>
+  </div>
+</footer>
+<!--BODY-END-->
+<script src="script.js"></script>
+</body>
+</html>
